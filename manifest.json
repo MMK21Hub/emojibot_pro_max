@@ -1,0 +1,25 @@
+{
+  "display_information": {
+    "name": "Dev Emojibot Pro Max",
+    "description": "Uploading emojis, day and night",
+    "background_color": "#002025"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "Dev Emojibot Pro Max",
+      "always_online": false
+    }
+  },
+  "oauth_config": {
+    "redirect_urls": ["https://YOUR_DOMAIN/slack/oauth_redirect"],
+    "scopes": {
+      "bot": ["channels:read", "chat:write", "files:write", "files:read"],
+      "user": ["admin.teams:write"]
+    }
+  },
+  "settings": {
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": true,
+    "token_rotation_enabled": false
+  }
+}
