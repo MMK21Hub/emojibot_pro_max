@@ -9,7 +9,6 @@
     {
       "bot_user":
         { "display_name": "Dev Emojibot Pro Max", "always_online": false },
-      "shortcuts": [],
     },
   "oauth_config":
     {
