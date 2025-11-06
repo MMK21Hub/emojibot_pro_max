@@ -25,8 +25,8 @@ Emojibot but more enterprise.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-repo/slack-plus-plus.git
-   cd slack-plus-plus
+   git clone https://github.com/MMK21Hub/emojibot_pro_max.git
+   cd emojibot_pro_max
    ```
 
 2. Install dependencies:
